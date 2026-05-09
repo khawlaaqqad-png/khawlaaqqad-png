@@ -2,11 +2,14 @@
 
 📧 khawlaaaqqad@gmail.com | 📞 +970-595976441 | 📍 Nablus
 
-🎓 CIS Graduate | Aspiring Systems Analyst | Skilled in Organization & Communication
+🎓 CIS Graduate | Web Developer | Skilled in Organization & Communication
 
 ---
 
 ## 🎓 Education
+
+**AXSOS Academy | Web Development Program** (2026 – Expected August 2026)  
+*Intensive training to become a Full-Stack Web Developer*
 
 **Al-Quds Open University | Nablus** (2021 – 2025)
 - Computer Information Systems
@@ -21,10 +24,21 @@
 
 ## 🧠 Skills
 
-- **Languages:** Arabic (Native) – English (B1: Upper Intermediate)
-- **Tools:** Systems Analysis, Visual Basic, UML/DFD, SQL, Microsoft Visio, Draw.io, MS Office
-- **Soft Skills:** Communication, Organization, Time Management, Problem Solving, Leadership, Self-Learning
+### 💻 Technical Skills (Web Development)
+- **Front-End:** HTML5, CSS3, JavaScript (currently studying)
+- **Version Control:** Git & GitHub
+- **Tools:** VS Code, DevTools
+- **Design:** Responsive Design, Flexbox, Grid
 
+### 📌 Other Skills
+- SQL · Microsoft Office (Word, Excel, PowerPoint)
+
+### 🗣️ Languages
+- **Arabic:** Native
+- **English:** B1 (Upper Intermediate)
+
+### 🤝 Soft Skills
+- Communication · Organization · Time Management · Problem Solving · Leadership · Self-Learning
 ---
 
 ## 🚀 Currently Learning
